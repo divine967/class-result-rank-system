@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang='en'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Class Result & Rank System</title><link rel="stylesheet" href="style.css"></head><body>
+<div class='topbar'>
+<div>
+<h1>Class Result & Rank System</h1>
+<p>Poori class ka result • Rank list • Subject toppers • Pass % analytics</p></div>
+<div class='dev'>Krishna Kumar Bharti • BCA • HTML / CSS / JavaScript</div></div>
+<div class='wrap'>
+<div class='card'>
+<div class='grid' id='stats'></div></div>
+<div class='card'>
+<h3>Apni Class Ka Result Chalao</h3>
+<p style='margin-bottom:12px'><small>Demo students hatakar apni class ka result dalne ke liye pehla button dabao.</small></p>
+<div class='row'>
+<button class='red' onclick='clearDemo()'>Demo Band Karo — Apni Class Shuru Karo</button>
+<button class='gray' onclick='loadDemo()'>Demo Class Wapas Lao</button>
+</div></div>
+<div class='card'>
+<h3>Student Result Add Karein</h3>
+<div class='grid'>
+<input id='sname' placeholder='Student Name'>
+<input id='roll' placeholder='Roll No'>
+<input id='m1' type='number' placeholder='Computer (100)'>
+<input id='m2' type='number' placeholder='Programming (100)'>
+<input id='m3' type='number' placeholder='DBMS (100)'>
+<input id='m4' type='number' placeholder='Web Tech (100)'>
+<input id='m5' type='number' placeholder='Maths (100)'>
+</div>
+<br>
+<div class='row'>
+<button onclick='addStudent()'>+ Add Result</button>
+<button class='green' onclick='exportCSV()'>Export CSV</button>
+<button class='gray' onclick='window.print()'>Print Result</button></div></div>
+<div class='card'>
+<h3>🏆 Rank List</h3>
+<table><thead><tr><th>Rank</th><th>Roll</th><th>Name</th><th>Total /500</th><th>%</th><th>Grade</th><th>Division</th><th></th></tr></thead>
+<tbody id='tb'></tbody></table></div>
+<div class='card'>
+<h3>Subject-wise Class Average</h3>
+<canvas id='chart' width='760' height='230' style='width:100%'></canvas>
+<p id='toppers' style='margin-top:10px'></p></div>
+<script src="script.js"></script>
+</div>
+<div id='toast'></div></body></html>
